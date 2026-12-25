@@ -1,0 +1,10 @@
+{
+  "name": "iconos",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Genera íconos para web, Android y Windows sin gastar tokens",
+  "scripts": {
+    "prueba": "node iconos.mjs --estilo lucide --conceptos home,cart,heart --salida ./.prueba && node iconos.mjs --estilo ph-duotone --conceptos home --salida ./.prueba"
+  }
+}
