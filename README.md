@@ -27,7 +27,7 @@ Opcional: `--trazo 1.75` cambia el grosor de línea en las librerías que lo per
 
 ## Licencias y créditos
 
-Todas las librerías se pueden usar en apps comerciales.
+El código propio de este repo (`iconos.mjs`, el selector y el generador de Miniatura 3D) es **MIT** (ver `LICENSE`). Los dibujos de cada librería conservan su licencia propia; todas se pueden usar en apps comerciales.
 
 - **MIT:** Lucide (ISC), Tabler, Phosphor, Heroicons, Iconoir, Remix, Bootstrap Icons, Fluent UI System Icons y Fluent Emoji (Microsoft), Hugeicons (versión gratis), lottie-web.
 - **Apache 2.0:** Material Symbols (Google).
