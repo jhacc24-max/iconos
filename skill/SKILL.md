@@ -22,10 +22,10 @@ No escribas trazos SVG, VectorDrawables ni XAML a mano: los hace el script del r
 
 ## 2. Elegir (solo la primera vez)
 - **Nunca leas `selector-iconos.html`** (pesa más de 5 MB). Dale al usuario el enlace para abrirlo en el navegador: el artefacto "Selector de íconos · v2" o el archivo `selector/selector-iconos.html` del repo iconos.
-- Propón **una** recomendación según el rubro (tabla §4 de 09-ICONOS) y deja que elija. Él pega en el §7 lo que copia con "Lista para 09-ICONOS".
+- Da **3 propuestas** para que elija, igual que con los colores: un solo artefacto con las 3 lado a lado sobre una pantalla real de la app (barra de navegación, botones y contenido), en claro y oscuro, con la recomendada marcada según el rubro (tabla §4 de 09-ICONOS) y su motivo en una línea. Arma las 3 con `iconos.mjs` y nombres del índice, sin dibujar. Él pega en el §7 lo que copia con "Lista para 09-ICONOS". Lo elegido no se vuelve a preguntar.
 - Los 14 tipos (§2 de 09-ICONOS): 1 Lineal, 2 Sólido, 3 Duotono, 4 Plano a color (plano, sombra larga, cartón), 5 3D (volumen, isométrico), 6 Degradado (suave, brillante), 7 Arcilla, 8 Miniatura 3D, 9 Ilustrado (Streamline Plump, CC BY 4.0), 10 Sticker, 11 Neón (sin letrero), 12 Animado (Noto Animated, Lottie), 13 Línea luminosa, 14 3D con vida.
 - Regla del usuario: un ícono se ve solo, sin placa, forma ni degradado detrás (solo el menú puede llevar fondo).
-- Un tipo de contenido por app; barra de navegación, botones chicos y campos: siempre **Lineal** (activo en Relleno de la misma librería).
+- Un tipo de contenido por app. Barra de navegación, botones chicos y campos: también van en las 3 propuestas, siempre a color (Lineal a color, Duotono o Plano a color, con el activo en Relleno de la misma librería); nunca de un solo color gris o negro.
 
 ## 3. Reglas que no se saltan
 1. **Una librería y un estilo por app.** No mezclar.
